@@ -8,4 +8,4 @@ Story point calculating method:
 ## Demo: Every even Friday between 14:00 - 14:30
 
 # Commit message structure
-<#IssueID>-<[_feature_]/[_fix_]>-<commit description>
+< #IssueID > - < [_feature_] / [_fix_] > - < commit description >
